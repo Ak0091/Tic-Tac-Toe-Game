@@ -1,2 +1,5 @@
 # Tic-Tac-Toe-Game
-This is min project using html,css,js
+This is mini project using html,css,js
+<br>
+Best project for practice 
+
